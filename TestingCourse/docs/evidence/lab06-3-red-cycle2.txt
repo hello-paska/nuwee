@@ -1,0 +1,11 @@
+[xUnit.net 00:00:00.23]     Shop.UnitTests.Lab06.ShoppingCartTests.Add_NonPositiveQuantity_IsRejected(quantity: -1) [FAIL]
+[xUnit.net 00:00:00.23]     Shop.UnitTests.Lab06.ShoppingCartTests.Add_NonPositiveQuantity_IsRejected(quantity: 0) [FAIL]
+[xUnit.net 00:00:00.23]     Shop.UnitTests.Lab06.ShoppingCartTests.Add_SameSkuWithDifferentPrice_IsRejected [FAIL]
+[xUnit.net 00:00:00.23]     Shop.UnitTests.Lab06.ShoppingCartTests.EmptyCart_TotalIsZero [FAIL]
+[xUnit.net 00:00:00.27]     Shop.UnitTests.Lab06.ShoppingCartTests.Total_AppliesVolumeDiscountFromThreshold(subtotal: 2000, expected: 1900) [FAIL]
+[xUnit.net 00:00:00.27]     Shop.UnitTests.Lab06.ShoppingCartTests.Total_AppliesVolumeDiscountFromThreshold(subtotal: 999.99, expected: 999.99) [FAIL]
+[xUnit.net 00:00:00.27]     Shop.UnitTests.Lab06.ShoppingCartTests.Total_AppliesVolumeDiscountFromThreshold(subtotal: 1000, expected: 950) [FAIL]
+[xUnit.net 00:00:00.27]     Shop.UnitTests.Lab06.ShoppingCartTests.Add_SameSku_MergesQuantity [FAIL]
+[xUnit.net 00:00:00.27]     Shop.UnitTests.Lab06.ShoppingCartTests.Total_SumsAllLines [FAIL]
+[xUnit.net 00:00:00.27]     Shop.UnitTests.Lab06.ShoppingCartTests.Remove_DeletesLine [FAIL]
+Failed!  - Failed:    10, Passed:     7, Skipped:     0, Total:    17, Duration: 60 ms - Shop.UnitTests.dll (net8.0)

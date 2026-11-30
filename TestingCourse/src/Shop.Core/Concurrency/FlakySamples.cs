@@ -11,7 +11,7 @@ public sealed class UnsafeOrderNumberGenerator
     public int Next()
     {
         var current = _last;
-        Thread.SpinWait(50); // розширює «вікно» гонки, щоб її було видно в демонстрації
+        Thread.SpinWait(1); // «вікно» гонки: між читанням і записом інший потік може встигнути змінити значення
         _last = current + 1;
         return _last;
     }

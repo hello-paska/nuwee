@@ -1,0 +1,19 @@
+[xUnit.net 00:00:00.63]     Shop.UiTests.Lab10.SeleniumLoginTests.InvalidLogin_ShowsError_AndDoesNotLeakPassword(email: "student@example.test", password: "wrong-password", expected: "Invalid email or password") [SKIP]
+[xUnit.net 00:00:00.63]       ChromeDriver недоступний: InvalidOperationException: session not created: This version of ChromeDriver only supports Chrome version 147
+[xUnit.net 00:00:00.87]     Shop.UiTests.Lab10.SeleniumLoginTests.InvalidLogin_ShowsError_AndDoesNotLeakPassword(email: "", password: "", expected: "Email and password are required") [SKIP]
+[xUnit.net 00:00:00.87]       ChromeDriver недоступний: InvalidOperationException: session not created: This version of ChromeDriver only supports Chrome version 147
+[xUnit.net 00:00:01.13]     Shop.UiTests.Lab10.SeleniumLoginTests.ValidLogin_OpensDashboard_WithGreeting [SKIP]
+[xUnit.net 00:00:01.13]       ChromeDriver недоступний: InvalidOperationException: session not created: This version of ChromeDriver only supports Chrome version 147
+[xUnit.net 00:00:01.39]     Shop.UiTests.Lab10.SeleniumLoginTests.SignOut_ReturnsToLogin [SKIP]
+[xUnit.net 00:00:01.39]       ChromeDriver недоступний: InvalidOperationException: session not created: This version of ChromeDriver only supports Chrome version 147
+  Skipped Shop.UiTests.Lab10.SeleniumLoginTests.InvalidLogin_ShowsError_AndDoesNotLeakPassword(email: "student@example.test", password: "wrong-password", expected: "Invalid email or password") [1 ms]
+  Skipped Shop.UiTests.Lab10.SeleniumLoginTests.InvalidLogin_ShowsError_AndDoesNotLeakPassword(email: "", password: "", expected: "Email and password are required") [1 ms]
+  Skipped Shop.UiTests.Lab10.SeleniumLoginTests.ValidLogin_OpensDashboard_WithGreeting [1 ms]
+  Skipped Shop.UiTests.Lab10.SeleniumLoginTests.SignOut_ReturnsToLogin [1 ms]
+  Passed Shop.UiTests.Lab09.PlaywrightLoginTests.Login_ShowsDashboard [331 ms]
+  Passed Shop.UiTests.Lab09.PlaywrightLoginTests.Login_WithBadCredentials_ShowsAlertAndStaysOnLogin(email: "", password: "", message: "Email and password are required") [228 ms]
+  Passed Shop.UiTests.Lab09.PlaywrightLoginTests.Login_WithBadCredentials_ShowsAlertAndStaysOnLogin(email: "student@example.test", password: "wrong-password", message: "Invalid email or password") [206 ms]
+  Passed Shop.UiTests.Lab09.PlaywrightLoginTests.Login_WithBadCredentials_ShowsAlertAndStaysOnLogin(email: "nobody@example.test", password: "demo-password", message: "Invalid email or password") [202 ms]
+  Passed Shop.UiTests.Lab09.PlaywrightLoginTests.Dashboard_WithoutLogin_RedirectsToLogin [79 ms]
+  Passed Shop.UiTests.Lab09.PlaywrightLoginTests.Dashboard_GreetingAppearsAfterAsyncLoad [309 ms]
+  Passed Shop.UiTests.Lab09.PlaywrightLoginTests.SignOut_ReturnsToLogin_AndProtectsDashboard [330 ms]

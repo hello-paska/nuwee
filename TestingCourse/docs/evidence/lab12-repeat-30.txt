@@ -1,0 +1,6 @@
+Запусків: 30; фільтр: Category=Lab12; запусків з хоча б однією відмовою: 30
+Тест                                                Відмов Частка
+Flaky_FixedSleep_AssumesJobFinishesIn200ms                    15      50%
+Flaky_Race_UnsafeGeneratorProducesDuplicates                  23      77%
+Flaky_SharedState_A_Sets10Percent                             12      40%
+Flaky_SharedState_B_Sets20Percent                             18      60%

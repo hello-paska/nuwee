@@ -44,6 +44,7 @@
 |---|---|---|---|---|---|---|
 | [46519302356](https://github.com/hello-paska/nuwee/actions/runs/46519302356) | `cfd92fb` | ✅ 118 + 4 пропущено | ✅ 40 | ❌ 10/11 | **failure** | 2 хв 34 с |
 | [46520450930](https://github.com/hello-paska/nuwee/actions/runs/46520450930) | `b20cf65` | ✅ 118 + 4 пропущено | ✅ 40 | ✅ 11/11 | **success** | 2 хв 3 с |
+| [46522290109](https://github.com/hello-paska/nuwee/actions/runs/46522290109) | `e44d8b5` | ✅ 118 + 4 пропущено | ✅ 42 (+2 граничні тести ЛР 7) | ✅ 11/11 | **success** | 2 хв 2 с |
 
 4 пропущені unit-тести — це демонстраційні flaky-тести ЛР 12, які вмикаються лише `RUN_FLAKY_DEMO=1`. Артефакти кожного прогону: `unit-test-results` (~37 КБ, TRX + coverage), `integration-test-results` (~8 КБ), `ui-test-results` (~220–235 КБ; за конфігурацією `UI_ARTIFACTS_DIR` — TRX, trace-файли Playwright і скриншоти/HTML Selenium; вміст архіву з цього середовища не завантажувався — мережева політика блокує сховище артефактів GitHub).
 

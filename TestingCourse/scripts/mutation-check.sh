@@ -52,3 +52,6 @@ for m in "${mutations[@]}"; do
     printf '| %s | %s | ❌ НЕ виявлено | 0 |\n' "$lab" "$desc"
   fi
 done
+
+# Відновлюємо збірку з немутованого коду, щоб наступні запуски з --no-build не використовували мутовані бінарники.
+dotnet build -v quiet -nologo >/dev/null

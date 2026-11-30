@@ -82,6 +82,16 @@ public class CustomerRepositoryTests
             () => db.InsertAsync(CustomerFactory.Create(name: new string('x', length))));
     }
 
+    [Theory]
+    [InlineData(1)]
+    [InlineData(100)]
+    public async Task Insert_NameLengthOnConstraintBoundary_IsAccepted(int length)
+    {
+        await using var db = await CreateIsolatedDatabaseAsync();
+        var id = await db.InsertAsync(CustomerFactory.Create(name: new string('x', length)));
+        Assert.Equal(length, (await db.FindAsync(id))!.Name.Length);
+    }
+
     [Fact]
     public async Task FindByEmail_UsesCaseInsensitiveCollation()
     {

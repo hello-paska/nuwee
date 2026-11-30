@@ -1,0 +1,10 @@
+# Крок 2: Flaky_SharedState_A окремо, 15 запусків
+#   RUN_FLAKY_DEMO=1 dotnet test tests/Shop.UnitTests --filter "FullyQualifiedName~Flaky_SharedState_A"
+15 × "Failed: 0"  (0 відмов із 15)
+
+# Крок 3: усі нестабільні тести без паралельного виконання колекцій, 15 запусків
+#   RUN_FLAKY_DEMO=1 dotnet test tests/Shop.UnitTests --filter "Category=Lab12&Kind=Flaky" -- xUnit.ParallelizeTestCollections=false
+Flaky_FixedSleep_AssumesJobFinishesIn200ms        11 / 15
+Flaky_Race_UnsafeGeneratorProducesDuplicates      14 / 15
+Flaky_SharedState_A_Sets10Percent                  0 / 15
+Flaky_SharedState_B_Sets20Percent                  0 / 15

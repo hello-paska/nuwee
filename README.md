@@ -70,3 +70,9 @@ $env:MAIL_USER="ваш@gmail.com"; $env:MAIL_PASS="парольдодатка"; 
 - Пакети `path`, `os`, `fs`, `events` встановлено з npm згідно із завданням, але Node.js завжди імпортує вбудовані модулі з такими іменами — код працює однаково.
 - У прикладі п. 17 рядок `s1.rgb(34, 208, 95)(NUWM)` без лапок дає помилку `NUWM is not defined`; виправлено на `('NUWM')`.
 - У `program.js` каталог створюється синхронно (`mkdirSync`), щоб він гарантовано існував до першого запису у файл.
+
+---
+
+# Автоматизоване тестування (.NET 8 / C#), ЛР 1–15
+
+Окремий курс — у каталозі [`TestingCourse/`](TestingCourse/README.md): вебзастосунок Shop, unit/integration/API/UI-тести (xUnit, SQLite, Playwright, Selenium), CI у GitHub Actions (`.github/workflows/dotnet-tests.yml`) і звіти до кожної роботи в `TestingCourse/docs/labs/`.

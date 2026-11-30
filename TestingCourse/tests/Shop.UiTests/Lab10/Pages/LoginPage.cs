@@ -15,7 +15,7 @@ public sealed class LoginPage(IWebDriver driver, Uri baseUrl)
     private static readonly By ErrorAlert = By.CssSelector("[role=alert]");
     private static readonly By Heading = By.TagName("h1");
 
-    private readonly WebDriverWait _wait = new(driver, TimeSpan.FromSeconds(10));
+    private readonly WebDriverWait _wait = DriverFactory.CreateWait(driver);
 
     public LoginPage Open()
     {

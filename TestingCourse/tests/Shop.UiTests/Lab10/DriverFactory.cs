@@ -1,5 +1,6 @@
 using OpenQA.Selenium;
 using OpenQA.Selenium.Chrome;
+using OpenQA.Selenium.Support.UI;
 
 namespace Shop.UiTests.Lab10;
 
@@ -29,5 +30,17 @@ public static class DriverFactory
         var driver = new ChromeDriver(service, options, TimeSpan.FromSeconds(60));
         driver.Manage().Timeouts().ImplicitWait = TimeSpan.Zero; // лише явні очікування, без змішування з неявними
         return driver;
+    }
+
+    /// <summary>
+    /// Явне очікування для Page Object. Ігноруємо StaleElementReferenceException:
+    /// після кліку браузер ще може показувати стару сторінку, і знайдений на ній елемент
+    /// «застаріває» в момент навігації (саме такий збій зафіксовано в першому прогоні CI).
+    /// </summary>
+    public static WebDriverWait CreateWait(IWebDriver driver, int seconds = 10)
+    {
+        var wait = new WebDriverWait(driver, TimeSpan.FromSeconds(seconds));
+        wait.IgnoreExceptionTypes(typeof(NoSuchElementException), typeof(StaleElementReferenceException));
+        return wait;
     }
 }

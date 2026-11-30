@@ -1,0 +1,32 @@
+# GitHub Actions run 46519302356, job «UI tests (Playwright + Selenium)», commit cfd92fb
+# https://github.com/hello-paska/nuwee/actions/runs/46519302356
+  Failed Shop.UiTests.Lab10.SeleniumLoginTests.ValidLogin_OpensDashboard_WithGreeting [714 ms]
+  Error Message:
+   OpenQA.Selenium.StaleElementReferenceException : stale element reference: stale element not found
+  (Session info: chrome=158.0.8127.36); For documentation on this error, please visit: https://www.selenium.dev/documentation/webdriver/troubleshooting/errors#stale-element-reference-exception
+  Stack Trace:
+     at OpenQA.Selenium.WebDriver.UnpackAndThrowOnError(Response errorResponse, String commandToExecute)
+   at OpenQA.Selenium.WebDriver.ExecuteAsync(String driverCommandToExecute, Dictionary`2 parameters)
+   at OpenQA.Selenium.WebDriver.InternalExecute(String driverCommandToExecute, Dictionary`2 parameters)
+   at OpenQA.Selenium.WebElement.Execute(String commandToExecute, Dictionary`2 parameters)
+   at OpenQA.Selenium.WebElement.get_Text()
+   at Shop.UiTests.Lab10.Pages.DashboardPage.<>c.<WaitUntilLoaded>b__6_0(IWebDriver d) in /home/runner/work/nuwee/nuwee/TestingCourse/tests/Shop.UiTests/Lab10/Pages/DashboardPage.cs:line 16
+   at OpenQA.Selenium.Support.UI.DefaultWait`1.Until[TResult](Func`2 condition, CancellationToken token)
+   at OpenQA.Selenium.Support.UI.DefaultWait`1.Until[TResult](Func`2 condition)
+   at Shop.UiTests.Lab10.Pages.DashboardPage.WaitUntilLoaded() in /home/runner/work/nuwee/nuwee/TestingCourse/tests/Shop.UiTests/Lab10/Pages/DashboardPage.cs:line 16
+   at Shop.UiTests.Lab10.Pages.LoginPage.LoginAs(String email, String password) in /home/runner/work/nuwee/nuwee/TestingCourse/tests/Shop.UiTests/Lab10/Pages/LoginPage.cs:line 38
+...
+fail: Microsoft.AspNetCore.Server.Kestrel[13]
+      Connection id "0HNQF5BR3A899", Request id "0HNQF5BR3A899:00000004": An unhandled exception was thrown by the application.
+      System.ObjectDisposedException: Cannot access a disposed object.
+      Object name: 'IServiceProvider'.
+         at Microsoft.Extensions.DependencyInjection.ServiceLookup.ThrowHelper.ThrowObjectDisposedException()
+         at Microsoft.Extensions.DependencyInjection.ServiceProviderServiceExtensions.GetRequiredService(IServiceProvider provider, Type serviceType)
+...
+Test Run Failed.
+Total tests: 11
+     Passed: 10
+     Failed: 1
+ Total time: 15.3933 Seconds
+##[error]Process completed with exit code 1.
+##[group]Run actions/upload-artifact@v4

@@ -9,7 +9,7 @@ public sealed class DashboardPage(IWebDriver driver)
     private static readonly By Greeting = By.Id("greeting");
     private static readonly By SignOutButton = By.XPath("//button[normalize-space()='Sign out']");
 
-    private readonly WebDriverWait _wait = new(driver, TimeSpan.FromSeconds(10));
+    private readonly WebDriverWait _wait = DriverFactory.CreateWait(driver);
 
     public DashboardPage WaitUntilLoaded()
     {

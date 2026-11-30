@@ -26,7 +26,11 @@ public sealed class LiveServerFixture : IAsyncLifetime
 
     public async Task DisposeAsync()
     {
-        if (_app is not null) await _app.DisposeAsync();
+        if (_app is null) return;
+        // Спершу коректна зупинка (дочекатися запитів «у польоті»), потім звільнення DI-контейнера.
+        // Без StopAsync запит від браузера, що ще не закрився, падав з ObjectDisposedException.
+        await _app.StopAsync();
+        await _app.DisposeAsync();
     }
 }
 

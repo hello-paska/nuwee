@@ -1,0 +1,4 @@
+Test run for /home/user/nuwee/TestingCourse/tests/Shop.UnitTests/bin/Debug/net8.0/Shop.UnitTests.dll (.NETCoreApp,Version=v8.0)
+Starting test execution, please wait...
+A total of 1 test files matched the specified pattern.
+Passed!  - Failed:     0, Passed:     7, Skipped:     0, Total:     7, Duration: 3 ms - Shop.UnitTests.dll (net8.0)

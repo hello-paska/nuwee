@@ -141,7 +141,7 @@ class SVG:
 # ---------------------------------------------------------------------------
 #  Рамка діаграми у стилі BPwin
 # ---------------------------------------------------------------------------
-def bpwin_frame(s, node, title, number, author="Студент ПІБ", project="Продаж туристичного продукту",
+def bpwin_frame(s, node, title, number, author="Панасюк М.М.", project="Продаж туристичного продукту",
                 header=True):
     W, H = s.w, s.h
     s.rect(4, 4, W - 8, H - 8, fill="none", stroke="black", sw=1.5)

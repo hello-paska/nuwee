@@ -101,7 +101,7 @@ def activity_cost_report(res, path):
     """Текстовий звіт у форматі BPwin Activity Cost Report."""
     lines = []
     lines.append("Activity Cost Report")
-    lines.append("Модель: Продаж туристичного продукту (IDEF0)        Автор: Студент ПІБ        Дата: 30.11.2026")
+    lines.append("Модель: Продаж туристичного продукту (IDEF0)        Автор: Панасюк М.М.        Дата: 30.11.2026")
     lines.append("Одиниці: валюта – гривня (грн), час – години; вартість – на одне замовлення туру")
     lines.append("=" * 132)
     cn = [c[0] for c in CENTERS]
